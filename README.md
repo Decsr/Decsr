@@ -17,13 +17,13 @@ A VS Code-style git workspace and a live, read-only watcher for coding agents, a
 - Press `Y` to jump from a changed file to the agent step that wrote it
 - Responsive down to a 30×8 split, light and dark themes, single binary for Linux, macOS and Windows
 
-<a href="https://github.com/Decsr/decsr-tui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/decsr-tui-demo-dark.gif"><img src="assets/decsr-tui-demo-light.gif" alt="decsr-tui demo: a git workspace on one side and a live coding agent session on the other, inside one terminal" width="100%"></picture></a>
+<a href="https://github.com/Decsr/decsr-tui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/decsr-tui-demo-dark.gif"><img src="assets/decsr-tui-demo-light.gif" alt="decsr-tui demo: browse files in the Explorer, stage a hunk in Source Control, follow a live agent session, then press Y to jump between a changed file and the agent step that wrote it" width="100%"></picture></a>
 
 <img alt="Latest decsr-tui release" src="https://img.shields.io/github/v/release/Decsr/decsr-tui?style=flat-square&labelColor=173f3d&color=df6847"> &nbsp; [Install](https://github.com/Decsr/decsr-tui#install) · [Repository](https://github.com/Decsr/decsr-tui)
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-building-dark.svg"><img src="assets/head-building-light.svg" alt="Also building: Decsr-Code. Handwritten note: the agents do the work, I approve the plan" width="100%"></picture>
 
-A multi-agent coding pipeline in the terminal. It splits a task into a graph of nodes, and roles (planner, coder, reviewer, QA, security) work on them in parallel across Claude Code, Codex, OpenCode and local models, within a budget you set.
+A terminal app that runs a team of coding agents on your repository. A lead agent splits the task into a graph of nodes and gives each one a role, like pm, coder, qa or security. You approve one plan, the nodes run in parallel in their own git worktrees, a Build & test check runs when code changed, and you merge the result or open a pull request. Mix Claude, Codex, OpenCode, Copilot and local models in one task.
 
 <a href="https://github.com/Decsr/Decsr-Code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-decsr-code-dark.svg"><img src="assets/card-decsr-code-light.svg" alt="Decsr-Code, a multi-agent coding pipeline: a task splits into a graph of nodes worked in parallel by planner, coder, reviewer, QA and security roles across Claude Code, Codex, OpenCode and local models, within a budget" width="100%"></picture></a>
 
@@ -31,15 +31,7 @@ A multi-agent coding pipeline in the terminal. It splits a task into a graph of 
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-tools-dark.svg"><img src="assets/head-tools-light.svg" alt="Tools I reach for" width="100%"></picture>
 
-<img alt="Go" src="https://img.shields.io/badge/Go-173f3d?style=flat-square&logo=go&logoColor=ffffff">
-<img alt="Bubble Tea" src="https://img.shields.io/badge/Bubble%20Tea-df6847?style=flat-square&logoColor=ffffff">
-<img alt="C#" src="https://img.shields.io/badge/C%23-f0d06e?style=flat-square&logo=dotnet&logoColor=173f3d">
-<img alt="Java" src="https://img.shields.io/badge/Java-68736e?style=flat-square&logo=openjdk&logoColor=ffffff">
-<img alt="Python" src="https://img.shields.io/badge/Python-c7d0ca?style=flat-square&logo=python&logoColor=173f3d">
-<img alt="C/C++" src="https://img.shields.io/badge/C%2FC%2B%2B-173f3d?style=flat-square&logo=cplusplus&logoColor=ffffff">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-df6847?style=flat-square&logo=docker&logoColor=ffffff">
-<img alt="Git" src="https://img.shields.io/badge/Git-f0d06e?style=flat-square&logo=git&logoColor=173f3d">
-<img alt="Linux" src="https://img.shields.io/badge/Linux-68736e?style=flat-square&logo=linux&logoColor=ffffff">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="Tools I reach for. Daily: Go, Bubble Tea, Lip Gloss. Also fluent: C#, Java, Python, C/C++. Around the code: Git, GitHub Actions, Docker, Linux" width="100%"></picture>
 
 <details>
 <summary>Earlier work</summary>
