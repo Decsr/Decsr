@@ -1,12 +1,18 @@
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Truong Nguyen Hoang Long: I build terminal tools that are nice to look at" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Truong Nguyen Hoang Long: Software engineer: software, hardware &amp; web systems" width="100%"></picture>
 </div>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark.svg"><img src="assets/head-about-light.svg" alt="About" width="100%"></picture>
 
-I'm a software engineer who cares about the 80×24 grid as much as the code behind it. Mostly Go these days. I spend a lot of time pair-programming with AI agents, and I got tired of not seeing what they were doing, so I built a TUI to watch them.
+I'm a software engineer working at the boundary between **software, hardware and web systems**, from REST APIs to the control software that runs industrial machines.
 
-Things I care about: layouts that survive a narrow split, keys you can guess, colours that work in light *and* dark, and tools that never touch anything they weren't asked to.
+- **Now: industrial machine software (C++17, Qt 6 / QML).** I build the touchscreen control apps and the central dashboard for a multi-machine production line. I design and implement the MQTT messaging between machine software, firmware and the web system, which drives real-time status dashboards, central log storage and remote control. The apps talk to controller boards over USB and serial, sync with a cloud server, and ship as packaged updates. I write the specifications that the software, firmware and web teams build from, and verify end-to-end behaviour with the hardware teams during commissioning. Our codebase is tested with Qt Test and Qt Quick Test, runs against device simulators, and builds warning-free under clang-tidy.
+- **Before: backend developer (C# / .NET).** I built REST APIs and backend features for enterprise clients in Japan, handled deployment and production support, and migrated legacy Visual Basic modules to C#.
+- **On my own: developer tools (Go).** I build and release [decsr-tui](https://github.com/Decsr/decsr-tui) and [Decsr-Code](https://github.com/Decsr/Decsr-Code) for Linux, macOS and Windows, with CI on all three systems, automated tests and checksum-verified installers.
+
+B.Sc. in Software Engineering (2026) · informatics competition prizes · English (working proficiency), Vietnamese (native).
+
+**Open to backend, full-stack and C++/Qt system-integration roles, remote or hybrid.** Reach me on [LinkedIn](https://www.linkedin.com/in/decsr/).
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-featured-dark.svg"><img src="assets/head-featured-light.svg" alt="Featured: decsr-tui. Handwritten note: this is the one I'm proud of" width="100%"></picture>
 
@@ -31,7 +37,7 @@ A terminal app that runs a team of coding agents on your repository. A lead agen
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-tools-dark.svg"><img src="assets/head-tools-light.svg" alt="Tools I reach for" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="Tools I reach for. Daily: Go, Bubble Tea, Lip Gloss. Also fluent: C#, Java, Python, C/C++. Around the code: Git, GitHub Actions, Docker, Linux" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="Tools I reach for. Daily: C++17, Qt 6 / QML, MQTT, CMake. Backend: C#, ASP.NET Core, Java, Spring Boot, PostgreSQL, SQL Server. Side projects: Go, Bubble Tea. Around the code: Git, GitLab, GitHub Actions, Docker, Linux" width="100%"></picture>
 
 <details>
 <summary>Earlier work</summary>
